@@ -1,0 +1,37 @@
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\appsettings.Development.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\appsettings.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Chapter 2 API Workbench.exe
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Chapter 2 API Workbench.deps.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Chapter 2 API Workbench.runtimeconfig.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Chapter 2 API Workbench.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Chapter 2 API Workbench.pdb
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.csproj.AssemblyReference.cache
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.GeneratedMSBuildEditorConfig.editorconfig
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.AssemblyInfoInputs.cache
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.AssemblyInfo.cs
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.csproj.CoreCompileInputs.cache
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.MvcApplicationPartsAssemblyInfo.cs
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.MvcApplicationPartsAssemblyInfo.cache
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\staticwebassets.build.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\staticwebassets.development.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\scopedcss\bundle\Chapter 2 API Workbench.styles.css
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\refint\Chapter 2 API Workbench.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.pdb
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.genruntimeconfig.cache
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\ref\Chapter 2 API Workbench.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\bin\Debug\net6.0\Chapter 2 API Workbench.staticwebassets.endpoints.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter 2 API Workbench.sourcelink.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\bak2021\_____AI_Skills\Prompt_Engineering_Book_API\AI Prompt Engineering\Chapter 2 API Workbench\obj\Debug\net6.0\Chapter .DBAF336E.Up2Date

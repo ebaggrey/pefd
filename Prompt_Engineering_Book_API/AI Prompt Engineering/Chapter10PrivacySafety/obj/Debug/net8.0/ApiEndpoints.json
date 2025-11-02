@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "SecureChatApi.Controllers.SecureChatController",
+    "Method": "SendMessage",
+    "RelativePath": "api/SecureChat",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SecureChatApi.Models.ChatRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SecureChatApi.Models.ChatResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SecureChatApi.Controllers.SecureChatController",
+    "Method": "HealthCheck",
+    "RelativePath": "api/SecureChat/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

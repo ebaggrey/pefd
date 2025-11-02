@@ -1,0 +1,6 @@
+@Chapter9ImageAudioVideo_HostAddress = http://localhost:5012
+
+GET {{Chapter9ImageAudioVideo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

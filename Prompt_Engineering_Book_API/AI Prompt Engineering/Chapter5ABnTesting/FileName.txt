@@ -1,0 +1,102 @@
+Example Test Runs
+Here are some example test runs you can use to test the API:
+
+Example 1: Basic Test
+
+// Example test request
+var testRequest = new TournamentRequest
+{
+    Inputs = new[] { "Explain quantum computing in simple terms" },
+    Variants = new[]
+    {
+        new PromptVariant
+        {
+            Id = "v1",
+            SystemPrompt = "You are a helpful assistant.",
+            UserPromptTemplate = "Please explain: {input}"
+        },
+        new PromptVariant
+        {
+            Id = "v2", 
+            SystemPrompt = "You are a professor explaining complex topics to students.",
+            UserPromptTemplate = "Break down this concept for beginners: {input}"
+        }
+    },
+    JudgePrompt = "Rate the clarity of this explanation from 1-5, where 1 is poor and 5 is excellent.",
+    ContestantModel = "gpt-4"
+};
+
+
+
+Example 2: Multiple Inputs Test
+
+var multipleInputsRequest = new TournamentRequest
+{
+    Inputs = new[] 
+    {
+        "What is machine learning?",
+        "How does photosynthesis work?",
+        "Explain the theory of relativity"
+    },
+    Variants = new[]
+    {
+        new PromptVariant
+        {
+            Id = "concise",
+            SystemPrompt = "Be very concise and to the point.",
+            UserPromptTemplate = "Briefly explain: {input}"
+        },
+        new PromptVariant
+        {
+            Id = "detailed",
+            SystemPrompt = "Provide comprehensive explanations with examples.",
+            UserPromptTemplate = "Explain in detail: {input}"
+        }
+    },
+    JudgePrompt = "Score this explanation from 1-10 based on accuracy and completeness.",
+    ContestantModel = "gpt-4"
+};
+
+
+Example 3: Creative Writing Test
+
+var creativeRequest = new TournamentRequest
+{
+    Inputs = new[] { "A mysterious door appears in the forest" },
+    Variants = new[]
+    {
+        new PromptVariant
+        {
+            Id = "fantasy",
+            SystemPrompt = "You are a fantasy writer. Create vivid, imaginative descriptions.",
+            UserPromptTemplate = "Write a short story beginning: {input}"
+        },
+        new PromptVariant
+        {
+            Id = "horror",
+            SystemPrompt = "You are a horror writer. Create suspenseful and eerie stories.",
+            UserPromptTemplate = "Write a scary story beginning: {input}"
+        }
+    },
+    JudgePrompt = "Rate this story opening from 1-8 based on creativity and engagement.",
+    ContestantModel = "gpt-4"
+};
+
+
+
+Test: Use Swagger UI or Postman to test the endpoint:
+POST /api/prompttournament/run
+Content-Type: application/json
+
+{
+  "inputs": ["Explain AI in simple terms"],
+  "variants": [
+    {
+      "id": "test1",
+      "systemPrompt": "You are helpful",
+      "userPromptTemplate": "Explain: {input}"
+    }
+  ],
+  "judgePrompt": "Rate 1-5",
+  "contestantModel": "gpt-4"
+}

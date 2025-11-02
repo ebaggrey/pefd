@@ -1,0 +1,6 @@
+@Chapter6PromptChains_HostAddress = http://localhost:5179
+
+GET {{Chapter6PromptChains_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

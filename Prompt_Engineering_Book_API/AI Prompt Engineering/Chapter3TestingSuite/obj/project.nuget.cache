@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "SZaIxfdppN8=",
+  "success": true,
+  "projectFilePath": "C:\\bak2021\\_____AI_Skills\\Prompt_Engineering_Book_API\\AI Prompt Engineering\\Chapter3TestingSuite\\Chapter3TestingSuite.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Eb Aggrey\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.20\\microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512",
+    "C:\\Users\\Eb Aggrey\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.20\\microsoft.net.illink.tasks.8.0.20.nupkg.sha512",
+    "C:\\Users\\Eb Aggrey\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.20\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+@Chapter3TestingSuite_HostAddress = http://localhost:5146
+
+GET {{Chapter3TestingSuite_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{Chapter3TestingSuite_HostAddress}}/todos/1
+Accept: application/json
+
+###

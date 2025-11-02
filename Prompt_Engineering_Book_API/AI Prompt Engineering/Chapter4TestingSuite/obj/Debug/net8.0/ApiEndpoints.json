@@ -1,0 +1,105 @@
+[
+  {
+    "ContainingType": "Chapter4TestingSuite.Controllers.PromptTestController",
+    "Method": "HealthCheck",
+    "RelativePath": "api/PromptTest/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Chapter4TestingSuite.Controllers.PromptTestController",
+    "Method": "RunCustomTestSuite",
+    "RelativePath": "api/PromptTest/run-custom-suite",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "testCases",
+        "Type": "System.Collections.Generic.List\u00601[[Chapter4TestingSuite.Models.TestCase, Chapter4TestingSuite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chapter4TestingSuite.Models.TestSuiteResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Chapter4TestingSuite.Controllers.PromptTestController",
+    "Method": "RunSingleTest",
+    "RelativePath": "api/PromptTest/run-single",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "testCase",
+        "Type": "Chapter4TestingSuite.Models.TestCase",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chapter4TestingSuite.Models.TestResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Chapter4TestingSuite.Controllers.PromptTestController",
+    "Method": "RunTestSuite",
+    "RelativePath": "api/PromptTest/run-suite",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Chapter4TestingSuite.Models.TestSuiteResult",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Chapter4TestingSuite.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Chapter4TestingSuite.WeatherForecast, Chapter4TestingSuite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

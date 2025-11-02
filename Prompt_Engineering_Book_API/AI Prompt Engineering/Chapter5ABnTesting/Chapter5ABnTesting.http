@@ -1,0 +1,6 @@
+@Chapter5ABnTesting_HostAddress = http://localhost:5166
+
+GET {{Chapter5ABnTesting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

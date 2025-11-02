@@ -1,0 +1,6 @@
+@Chapter10PrivacySafety_HostAddress = http://localhost:5047
+
+GET {{Chapter10PrivacySafety_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

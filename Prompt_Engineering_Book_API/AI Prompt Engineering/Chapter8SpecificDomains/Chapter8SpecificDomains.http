@@ -1,0 +1,6 @@
+@Chapter8SpecificDomains_HostAddress = http://localhost:5090
+
+GET {{Chapter8SpecificDomains_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

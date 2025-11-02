@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "Chapter9ImageAudioVideo.Controllers.GenerateImageController",
+    "Method": "GenerateImage",
+    "RelativePath": "api/GenerateImage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Chapter9ImageAudioVideo.Models.ImageGenAPI.Models.ImageGenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Chapter9ImageAudioVideo.Models.ImageGenAPI.Models.ImageGenResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Chapter9ImageAudioVideo.Controllers.GenerateImageController",
+    "Method": "HealthCheck",
+    "RelativePath": "api/GenerateImage/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

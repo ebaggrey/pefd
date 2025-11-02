@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "ProductDescriptionController",
+    "Method": "GenerateDescription",
+    "RelativePath": "api/ProductDescription/generate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Chapter11PromptOps.Models.ProductDescriptionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ProductDescriptionController",
+    "Method": "RefreshPrompt",
+    "RelativePath": "api/ProductDescription/refresh-prompt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
